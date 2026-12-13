@@ -1,0 +1,7 @@
+Level Name: Branching in Git
+
+Objective: New branch creation and switching to the new branch
+
+Git Commands Used: git branch, git switch, git commit (or git switch -c)
+
+Explanation: The git branch command creates a new branch in the workflow. Branches allow independent development without affecting the main branch.
