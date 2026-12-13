@@ -1,0 +1,9 @@
+Lesson Name: Detach Yo Head
+
+Objective: Understanding usage of head in the workflow.
+
+Git Commands Used: git switch --detach
+
+Explanation: HEAD is the symbolic name given to the currently checked out commit.
+HEAD always points to the most recent commit which is reflected in the working tree.
+Most git commands which make changes to the working tree will start by changing HEAD.
