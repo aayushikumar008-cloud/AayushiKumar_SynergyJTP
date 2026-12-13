@@ -1,0 +1,7 @@
+Lesson Name: Remote Branches
+
+Objective: Understanding o/main (remote branch created on local repository as soon as a repository is cloned).
+
+Git Commands Used: git switch --detach o/main, git commit
+
+Explanation: o/main or origin/main branches exist as copies to the main branches on the remote repository and can be manipulated accordingly.
