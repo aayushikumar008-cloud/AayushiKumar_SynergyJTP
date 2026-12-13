@@ -1,0 +1,8 @@
+Lesson Name: Relative Refs
+
+Objective: Understanding the caret(^) operator used in relative references
+
+Git Commands Used: git switch --detach HEAD^
+
+Explanation: Saying main^ is equivalent to "the first parent of main".
+main^^ is the grandparent (second-generation ancestor) of main.
