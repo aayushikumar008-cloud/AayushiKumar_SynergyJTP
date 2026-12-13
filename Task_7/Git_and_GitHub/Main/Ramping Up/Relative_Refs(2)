@@ -1,0 +1,8 @@
+Lesson Name: Relative Refs 2 (~)
+
+Objective: Understanding relative references using tilde(~) operator and force moving branches.
+
+Git Commands Used: git branch -f main HEAD~3, git branch -f
+
+Explanatiion: The tilde operator is used to move branches positions up a definite number of positions relatively.
+The force moving allows for practical application of this relative reference.
