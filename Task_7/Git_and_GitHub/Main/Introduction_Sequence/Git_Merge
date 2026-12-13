@@ -1,0 +1,7 @@
+Level Name: Merging in Git
+
+Objective: Creation of new branches, switching to new branches and subsequently merging with existing main branch.
+
+Git Commands Used: git branch, git switch, git merge
+
+Explanation: Merging combines two branches, and in doing so, changes made in new branches are transferred to the main branch.
