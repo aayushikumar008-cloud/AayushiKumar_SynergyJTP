@@ -1,0 +1,8 @@
+Lesson Name: Rebase Introduction
+
+Objective: Understanding rebasing as another way of merging branches.
+
+Git Commands Used: git switch, git commit, git checkout, git rebase
+
+Explanation: Another way of combining work between branches, in addition to merging, is rebasing. 
+Rebasing essentially takes a set of commits, copies them, and puts them down somewhere else.
