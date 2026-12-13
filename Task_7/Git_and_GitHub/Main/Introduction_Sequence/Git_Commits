@@ -1,0 +1,7 @@
+Level Name: Introduction to Git Commits
+
+Objective: Learning how to create commits and understanding Git history.
+
+Git Commands Used: git commit
+
+Explanation: A commit in a git repository records a snapshot of all the files in your directory.
