@@ -1,0 +1,9 @@
+Lesson Name: Git Fetchin'
+
+Objective: Understanding the fetch command to copy commits from the remote repository to the local repository(clone).
+
+Git Commands Used: git fetch
+
+Explanation: Git fetch performs two main steps.
+It downloads the commits that the remote has but are missing from our local repository and updates where remote branches point.
+Git fetch essentially brings our local representation of the remote repository into synchronization with what the actual remote repository looks like.
